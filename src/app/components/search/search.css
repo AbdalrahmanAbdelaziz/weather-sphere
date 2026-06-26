@@ -1,0 +1,84 @@
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: linear-gradient(to right, #4361ee, #f72585);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInDown 0.8s both;
+}
+
+.header p {
+  color: #6c757d;
+  margin-bottom: 20px;
+  font-weight: 300;
+  animation: fadeIn 1s both 0.3s;
+}
+
+.search-container {
+  display: flex;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  animation: fadeInUp 0.8s both 0.5s;
+}
+
+.search-input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  background-color: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  padding-right: 100px;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 5px 25px rgba(67, 97, 238, 0.2);
+}
+
+.search-btn, .location-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6c757d;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.search-btn {
+  right: 60px;
+}
+
+.location-btn {
+  right: 15px;
+}
+
+.search-btn:hover, .location-btn:hover {
+  color: #4361ee;
+  background-color: rgba(67, 97, 238, 0.1);
+}
+
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2.2rem;
+  }
+}

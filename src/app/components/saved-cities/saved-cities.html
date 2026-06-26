@@ -1,0 +1,16 @@
+<div class="saved-cities animate__animated animate__fadeIn animate__delay-04s" *ngIf="cities.length > 0">
+  <h2>Saved Locations</h2>
+  <div class="saved-cities-list">
+    <div 
+      class="saved-city" 
+      *ngFor="let city of cities"
+      (click)="onCityClick(city)"
+    >
+      <span class="saved-city-name">{{ city }}</span>
+      <span 
+        class="saved-city-remove" 
+        (click)="onRemoveCity($event, city)"
+      >×</span>
+    </div>
+  </div>
+</div>

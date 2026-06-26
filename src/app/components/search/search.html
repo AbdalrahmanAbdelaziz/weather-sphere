@@ -1,0 +1,19 @@
+<div class="header">
+  <h1 class="animate__animated animate__fadeInDown">WeatherSphere</h1>
+  <p class="animate__animated animate__fadeIn">Your personal weather companion</p>
+  <div class="search-container animate__animated animate__fadeInUp">
+    <input 
+      type="text" 
+      [(ngModel)]="city" 
+      (keyup.enter)="onSearch()"
+      placeholder="Search for a city..." 
+      class="search-input"
+    >
+    <button (click)="onSearch()" class="search-btn" title="Search">
+      <i class="wi wi-direction-right"></i>
+    </button>
+    <button (click)="onLocation()" class="location-btn" title="Use my location">
+      <i class="wi wi-gps"></i>
+    </button>
+  </div>
+</div>
